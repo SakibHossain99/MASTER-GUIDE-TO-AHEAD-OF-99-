@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bengali: var(--font-noto-sans-bengali), ui-sans-serif, system-ui, sans-serif;
+
+  --color-cyber-purple: #9d4edd;
+  --color-electric-blue: #00f5d4;
+  --color-neon-pink: #f72585;
+}
+
+@layer base {
+  :root {
+    --background: #020617; /* slate-950 */
+    --foreground: #f8fafc; /* slate-50 */
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
